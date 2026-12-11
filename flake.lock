@@ -3,11 +3,11 @@
     "blocklist": {
       "flake": false,
       "locked": {
-        "lastModified": 1796915996,
-        "narHash": "sha256-bqGor12dsBAfT0kmixoQzEpAR0av+6dJAhyCj40Kngw=",
+        "lastModified": 1796976225,
+        "narHash": "sha256-YNcHgFlfPVGba6Ve4IPMPjoVYRnY5S6qQutocH22vYs=",
         "owner": "hagezi",
         "repo": "dns-blocklists",
-        "rev": "4b2acf103d0d64958d1f28f076720a3faf4e1aac",
+        "rev": "f926561c795a9f3daa5ea5e4db202a1ea2840c68",
         "type": "github"
       },
       "original": {
@@ -36,11 +36,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796541329,
-        "narHash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
+        "lastModified": 1796840808,
+        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
         "type": "github"
       },
       "original": {
