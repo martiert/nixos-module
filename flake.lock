@@ -3,11 +3,11 @@
     "blocklist": {
       "flake": false,
       "locked": {
-        "lastModified": 1797175172,
-        "narHash": "sha256-Rvkm1HihhrpBFbGqoNDNYAYnyDUg6iHwFqroVuy8fcA=",
+        "lastModified": 1797248862,
+        "narHash": "sha256-0ZbDfosk1CeZZgaazOcCtxrGkAdXyD0rzI1GyjoaDiU=",
         "owner": "hagezi",
         "repo": "dns-blocklists",
-        "rev": "5762b9e986cafb3bb7131de60af5bfaa2629e531",
+        "rev": "6ff80ce8ab48351d9d716f1c81b6603e295f71c9",
         "type": "github"
       },
       "original": {
